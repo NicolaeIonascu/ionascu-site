@@ -115,7 +115,7 @@ const graph = [org, website, ...jsonLd];
 
     <link rel="preconnect" href="https://i.ytimg.com" crossorigin />
     {import.meta.env.PROD && <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-J877WLFVG6"></script>}
-    {import.meta.env.PROD && <script is:inline>{`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-J877WLFVG6');`}</script>}
+    {import.meta.env.PROD && <script is:inline set:html="window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-J877WLFVG6');"></script>}
     {graph.map((o) => <script is:inline type="application/ld+json" set:html={JSON.stringify(o)} />)}
   </head>
   <body>
